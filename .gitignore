@@ -1,0 +1,4 @@
+output/
+*.ckpt
+__pycache__/
+*.pyc
