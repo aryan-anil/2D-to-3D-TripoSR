@@ -2,3 +2,4 @@ output/
 *.ckpt
 __pycache__/
 *.pyc
+*.ipynb
