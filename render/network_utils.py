@@ -9,6 +9,12 @@ from .utils import BaseModule
 
 
 class TriplaneUpsampleNetwork(BaseModule):
+    """
+    This module takes coarse (low-resolution) tri-planes and upsamples them to a higher resolution using transposed convolution.
+    Input: A tensor representing 3 feature planes (Tri-planes).
+    Output: The same planes with higher spatial resolution (H and W doubled).
+    """
+
     @dataclass
     class Config(BaseModule.Config):
         in_channels: int
@@ -119,6 +125,6 @@ class NeRFMLP(BaseModule):
 
         features = self.layers(x)
         features = features.reshape(*inp_shape, -1)
-        out = {"density": features[..., 0:1], "features": features[..., 1:4]}
+        out = {"density": features[..., 0:1], "features": features[..., 1:4]} # density 1 + features 3
 
         return out

@@ -1,3 +1,18 @@
+"""
+3D mesh
+   ↓
+UV unwrapping (xatlas)
+   ↓
+Rasterize 3D positions into UV space (position atlas)
+   ↓
+Query neural field at each position
+   ↓
+Write RGB into UV texture
+
+
+"""
+
+
 import numpy as np
 import torch
 import xatlas
