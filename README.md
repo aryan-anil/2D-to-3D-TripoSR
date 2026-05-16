@@ -1,6 +1,6 @@
 # TripoSR
 
-This repository is a modification of the [TripoSR](https://github.com/VAST-AI-Research/TripoSR) model by Stability AI and Tripo AI.
+This is an educational fork of [TripoSR](https://github.com/VAST-AI-Research/TripoSR) model by Stability AI and Tripo AI.
 
 ## Key Modifications
 
