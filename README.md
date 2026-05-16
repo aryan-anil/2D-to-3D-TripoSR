@@ -1,6 +1,6 @@
-# Custom TripoSR
+# TripoSR
 
-This repository is a modified implementation of the [TripoSR](https://github.com/VAST-AI-Research/TripoSR) model by Stability AI and Tripo AI.
+This repository is a modification of the [TripoSR](https://github.com/VAST-AI-Research/TripoSR) model by Stability AI and Tripo AI.
 
 ## Key Modifications
 
